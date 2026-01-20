@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ViagemLux - Experiências de viagem exclusivas para quem busca sofisticação">
+    <title>ViagemLux - Viagens de Luxo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
+    <link rel="shortcut icon" type="image/svg+xml" href="favicon.svg?v=2">
+    <link rel="apple-touch-icon" href="favicon.svg?v=2">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header id="header" class="header">
+        <div class="container-wide">
+            <div class="header-content">
+                <div class="logo" onclick="navigateTo('home')">
+                    <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/>
+                    </svg>
+                    <span class="logo-text">VIAGEMLUX</span>
+                </div>
+
+                <nav class="nav-desktop">
+                    <button class="nav-link" onclick="navigateTo('home')" data-page="home">Início</button>
+                    <button class="nav-link" onclick="navigateTo('catalogo')" data-page="catalogo">Destinos</button>
+                    <button class="nav-link" onclick="navigateTo('login')" data-page="login">Conta</button>
+                </nav>
+
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span class="hamburger"></span>
+                </button>
+            </div>
+
+            <nav class="nav-mobile" id="mobileNav">
+                <button class="nav-link-mobile" onclick="navigateTo('home')" data-page="home">Início</button>
+                <button class="nav-link-mobile" onclick="navigateTo('catalogo')" data-page="catalogo">Destinos</button>
+                <button class="nav-link-mobile" onclick="navigateTo('login')" data-page="login">Conta</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="mainContent">
+        <!-- Home Page -->
+        <div id="homePage" class="page active">
+            <!-- Hero Section -->
+            <section class="hero">
+                <div class="hero-background">
+                    <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=1600" alt="Destinos de Luxo" class="hero-image">
+                    <div class="hero-overlay"></div>
+                </div>
+                <div class="container-wide">
+                    <div class="hero-content">
+                        <h1 class="hero-title">Experiências Extraordinárias</h1>
+                        <p class="hero-subtitle">Destinos exclusivos para quem valoriza a excelência</p>
+                        <button class="btn-hero" onclick="navigateTo('catalogo')">
+                            Explorar Destinos
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12"/>
+                                <polyline points="12 5 19 12 12 19"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Stats Section -->
+            <section class="stats-section">
+                <div class="container">
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-number">50K+</div>
+                            <div class="stat-label">Clientes Exclusivos</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">120+</div>
+                            <div class="stat-label">Destinos Premium</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">15</div>
+                            <div class="stat-label">Anos de Expertise</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">98%</div>
+                            <div class="stat-label">Satisfação Garantida</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- About Section -->
+            <section class="about-section">
+                <div class="container">
+                    <div class="about-content">
+                        <div class="about-text">
+                            <span class="section-label">Sobre Nós</span>
+                            <h2 class="section-title">Excelência em Cada Detalhe</h2>
+                            <p class="section-description">
+                                Na ViagemLux, compreendemos que o luxo transcende o destino. É sobre a curadoria meticulosa, 
+                                o atendimento impecável e a criação de momentos que permanecem na memória para sempre.
+                            </p>
+                            <p class="section-description">
+                                Com mais de 15 anos de experiência no segmento de viagens exclusivas, oferecemos acesso 
+                                privilegiado aos destinos mais refinados do mundo, sempre com o padrão de excelência que 
+                                nossos clientes merecem.
+                            </p>
+                            <div class="features-list">
+                                <div class="feature-item">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                                        <polyline points="22 4 12 14.01 9 11.01"/>
+                                    </svg>
+                                    <span>Consultoria Personalizada 24/7</span>
+                                </div>
+                                <div class="feature-item">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                                        <polyline points="22 4 12 14.01 9 11.01"/>
+                                    </svg>
+                                    <span>Acesso a Experiências Exclusivas</span>
+                                </div>
+                                <div class="feature-item">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                                        <polyline points="22 4 12 14.01 9 11.01"/>
+                                    </svg>
+                                    <span>Garantia de Satisfação Total</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="about-image">
+                            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800" alt="Luxo e Sofisticação">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Testimonials -->
+            <section class="testimonials-section">
+                <div class="container">
+                    <div class="testimonials-header">
+                        <span class="section-label">Depoimentos</span>
+                        <h2 class="section-title">Experiências Inesquecíveis</h2>
+                    </div>
+                    <div class="testimonials-grid">
+                        <div class="testimonial-card">
+                            <div class="quote-icon">"</div>
+                            <p class="testimonial-text">
+                                A ViagemLux transformou nossa lua de mel em Paris em uma experiência absolutamente mágica. 
+                                Cada detalhe foi pensado com requinte e sofisticação. Impecável.
+                            </p>
+                            <div class="testimonial-author">
+                                <strong>Marina Santos</strong>
+                                <span>Empresária, São Paulo</span>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="quote-icon">"</div>
+                            <p class="testimonial-text">
+                                Profissionalismo exemplar. A curadoria de experiências no Japão superou todas as expectativas. 
+                                Voltaremos a viajar exclusivamente com a ViagemLux.
+                            </p>
+                            <div class="testimonial-author">
+                                <strong>Carlos Oliveira</strong>
+                                <span>Advogado, Rio de Janeiro</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CTA Section -->
+            <section class="cta-section">
+                <div class="container">
+                    <div class="cta-content">
+                        <h2>Pronto para sua próxima jornada exclusiva?</h2>
+                        <p>Entre em contato com nossos especialistas e descubra destinos extraordinários</p>
+                        <button class="btn-cta" onclick="navigateTo('catalogo')">
+                            Consultar Destinos
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12"/>
+                                <polyline points="12 5 19 12 12 19"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Catalog Page -->
+        <div id="catalogoPage" class="page">
+            <div class="catalog-hero">
+                <div class="container">
+                    <h1 class="page-title">Destinos Exclusivos</h1>
+                    <p class="page-subtitle">Experiências curadas para viajantes exigentes</p>
+                </div>
+            </div>
+
+            <div class="container">
+                <!-- Search and Filters -->
+                <div class="catalog-controls">
+                    <div class="search-wrapper">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"/>
+                            <path d="m21 21-4.35-4.35"/>
+                        </svg>
+                        <input type="text" id="searchInput" placeholder="Buscar destino..." oninput="filterPackages()">
+                    </div>
+                    <div class="filter-chips">
+                        <button class="chip active" data-category="all" onclick="filterByCategory('all')">Todos</button>
+                        <button class="chip" data-category="cultural" onclick="filterByCategory('cultural')">Cultural</button>
+                        <button class="chip" data-category="praia" onclick="filterByCategory('praia')">Praia</button>
+                        <button class="chip" data-category="aventura" onclick="filterByCategory('aventura')">Aventura</button>
+                        <button class="chip" data-category="urbano" onclick="filterByCategory('urbano')">Urbano</button>
+                    </div>
+                </div>
+
+                <div class="results-info">
+                    <span id="resultsCount">Exibindo 6 destinos exclusivos</span>
+                </div>
+
+                <!-- Packages Grid -->
+                <div class="packages-grid" id="packagesGrid">
+                    <!-- Packages will be inserted here by JavaScript -->
+                </div>
+
+                <!-- No Results -->
+                <div class="no-results" id="noResults" style="display: none;">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"/>
+                        <path d="m21 21-4.35-4.35"/>
+                    </svg>
+                    <h3>Nenhum destino encontrado</h3>
+                    <p>Tente ajustar sua busca ou explore outras categorias</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Login Page -->
+        <div id="loginPage" class="page">
+            <div class="login-hero">
+                <div class="container">
+                    <h1 class="page-title">Área do Cliente</h1>
+                    <p class="page-subtitle">Acesse sua conta ViagemLux</p>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="login-container">
+                    <div class="login-box">
+                        <h2>Bem-vindo de volta</h2>
+                        <p class="login-subtitle">Acesse sua conta para gerenciar suas reservas</p>
+
+                        <form class="login-form" onsubmit="handleLogin(event)">
+                            <div class="form-field">
+                                <label>E-mail</label>
+                                <input type="email" placeholder="seu@email.com" required>
+                            </div>
+
+                            <div class="form-field">
+                                <label>Senha</label>
+                                <input type="password" placeholder="Digite sua senha" required>
+                            </div>
+
+                            <div class="form-options">
+                                <label class="checkbox">
+                                    <input type="checkbox">
+                                    <span>Manter conectado</span>
+                                </label>
+                                <a href="#" class="link">Esqueceu a senha?</a>
+                            </div>
+
+                            <button type="submit" class="btn-submit">Acessar Conta</button>
+
+                            <p class="form-footer">
+                                Novo cliente? <a href="#" class="link">Cadastre-se aqui</a>
+                            </p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/>
+                        </svg>
+                        <span>VIAGEMLUX</span>
+                    </div>
+                    <p>Excelência em viagens de luxo desde 2010</p>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Destinos</h4>
+                    <ul>
+                        <li><a href="#">Europa</a></li>
+                        <li><a href="#">Ásia</a></li>
+                        <li><a href="#">América</a></li>
+                        <li><a href="#">Oceania</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Empresa</h4>
+                    <ul>
+                        <li><a href="#">Sobre</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Carreira</a></li>
+                        <li><a href="#">Contato</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Suporte</h4>
+                    <ul>
+                        <li><a href="#">Central de Ajuda</a></li>
+                        <li><a href="#">Termos de Uso</a></li>
+                        <li><a href="#">Privacidade</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 ViagemLux. Todos os direitos reservados.</p>
+                <div class="footer-links">
+                    <a href="#">Termos</a>
+                    <a href="#">Privacidade</a>
+                    <a href="#">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <button class="scroll-top" id="scrollTopBtn" onclick="scrollToTop()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="18 15 12 9 6 15"/>
+        </svg>
+    </button>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
